@@ -7,6 +7,7 @@
 |HTTPS|
 
 # Sitegrounds Infrastructure
+|Package|Version|
 |:---|---:|
 |PHP|v7.4~|
 |MySQL|unknown|
