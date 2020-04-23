@@ -36,8 +36,18 @@ This user can only perform CRUD operations on `Anime Review` custom post type.
 
 ### Anime
 1. The Title (*)
-2. The Content (*)
+2. The Content
 3. The Excerpt
 4. Anime Author (*)
 5. Anime Genre(s) (*)
 6. Anime Release Date
+
+### Genre
+1. The Title (*)
+2. The Content
+
+### Anime Review
+1. The Title (*)
+2. The Content
+3. Related Anime (*)
+4. Review Rating (*)
