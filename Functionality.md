@@ -19,3 +19,25 @@ This content block is located adjacent to the *Featured Post* content block and 
 This component is composed of three tabs: "popular", "latest", and "trending" which show Anime custom posts and Genre custom posts sorted by certain criteria.
 
 # Creating Custom Post Content
+This creation of custom post type content is limited by certain user permissions.
+
+## User Permissions
+
+### Administrator
+*(See default Administrator role for Wordpress)*
+
+### Anime Author
+This user can only perform CRUD operations on `Anime, Genre, and Anime Review` custom post types.
+
+### Reviewer
+This user can only perform CRUD operations on `Anime Review` custom post type.
+
+## Custom Post Types
+
+### Anime
+1. The Title (*)
+2. The Content (*)
+3. The Excerpt
+4. Anime Author (*)
+5. Anime Genre(s) (*)
+6. Anime Release Date
