@@ -13,7 +13,7 @@ The website, being as minimal as possible only consists of the front page and th
 ## [Functionality](https://github.com/JJ-Anime-Group/wp-anime-review/wiki/Functionaity)
 The functions of the website include: allowing custom content creation, user permission control and displaying targeted content displays.
 
-# [Lighthouse Audit](https://github.com/JJ-Anime-Group/wp-anime-review/wiki/Lighthouse Audit)
+# [Lighthouse Audit](https://github.com/JJ-Anime-Group/wp-anime-review/wiki/Lighthouse-Audit)
 This audit was executed on the live website after completion to determine accessibility.
 
 # [Hosting](https://github.com/JJ-Anime-Group/wp-anime-review/wiki/Hosting)
