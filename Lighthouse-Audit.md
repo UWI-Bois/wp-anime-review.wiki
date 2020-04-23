@@ -1,10 +1,10 @@
 Following a Google Developer Tools Web Application Audit, the results of which are shown below:
 
-Performance: 65%
-Accessibility: 66%
-Best Practices: 71%
-SEO: 85%
-Progressive Web App: Not Applicable
+1. Performance: 65%
+2. Accessibility: 66%
+3. Best Practices: 71%
+4. SEO: 85%
+5. Progressive Web App: Not Applicable
 
 # Performance
 The website overall took too long to load, an average of 4 seconds until the first meaningful render.
